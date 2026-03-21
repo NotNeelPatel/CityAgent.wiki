@@ -1,5 +1,5 @@
 ## Getting Started
-Navigate to the CityAgent website. A staging environment has been set up at https://notneelpatel.xyz/CityAgent for testing purposes.
+Navigate to the CityAgent website. A staging environment has been set up at https://notneelpatel.xyz/CityAgent for testing purposes. Note that there are some quirks to the staging environment which is documented in [Staging Environment](Staging-Environment).
 
 ### Logging In
 User accounts ensure valid individuals can access CityAgent. The default “employee” role is assigned to users, but their role can be upgraded to “admin” which allows them to upload and delete documents for the system.
