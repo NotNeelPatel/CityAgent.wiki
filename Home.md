@@ -10,3 +10,5 @@ Features of the system include:
 - Dark/Light mode
 - Role-Based Access Controls
 - Authentication to ensure only valid users can access the system
+
+For users: Please navigate to [Getting Started and Usage](Users-Getting-Started-and-Usage)
