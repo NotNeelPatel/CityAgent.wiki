@@ -53,9 +53,6 @@ cd CityAgent/backend
 > [!IMPORTANT]
 > You will need to set environment variables. See the [environment variables](../CityAgent-Environment-Variables#backend) page for more information.
 
-> [!IMPORTANT]
-> You will need to set environment variables. See the [environment variables]() page for more information.
-
 As with any sort of Python development, it is highly recommended that a virtual environment is set up (though not necessary)
 ```
 python3 -m venv .venv
