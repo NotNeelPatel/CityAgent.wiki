@@ -16,7 +16,7 @@ Navigate to the `frontend` directory
 cd CityAgent/frontend
 ```
 > [!IMPORTANT]
-> You will need to set environment variables. See the [environment variables](../CityAgent-Environment-Variables#frontend) page for more information.
+> You will need to set environment variables. See the [environment variables](CityAgent-Environment-Variables#frontend) page for more information.
 
 Install necessary packages (in the `frontend` directory)
 ```sh
@@ -51,7 +51,7 @@ Navigate to the `backend` directory
 cd CityAgent/backend
 ```
 > [!IMPORTANT]
-> You will need to set environment variables. See the [environment variables](../CityAgent-Environment-Variables#backend) page for more information.
+> You will need to set environment variables. See the [environment variables](CityAgent-Environment-Variables#backend) page for more information.
 
 As with any sort of Python development, it is highly recommended that a virtual environment is set up (though not necessary)
 ```
