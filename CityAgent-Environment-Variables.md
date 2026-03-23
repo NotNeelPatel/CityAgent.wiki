@@ -1,7 +1,7 @@
 # CityAgent Environment Variables
 The following environment variables must be set, either configured in the system that is hosting the `frontend` or `backend`, or in a file named .env in the `frontend` or `backend` folders, respectively.
 
-Frontend 
+## Frontend 
 ```
 VITE_SUPABASE_URL=<Base URL for the database>
 VITE_SUPABASE_PUBLISHABLE_OR_ANON_KEY=<Supabase publishable key>
@@ -9,7 +9,7 @@ VITE_API_BASE_URL=<Base URL for the backend API>
 EXCEL_ROWS_PER_VECTOR=10
 ```
 
-Backend
+## Backend
 ```
 AI_API_PROVIDER=<Either AZURE, OLLAMA, or OPENAI>
 OLLAMA_API_BASE=<Base URL for an Ollama server>
