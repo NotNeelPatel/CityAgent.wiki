@@ -2,6 +2,7 @@
 The following environment variables must be set, either configured in the system that is hosting the `frontend` or `backend`, or in a file named .env in the `frontend` or `backend` folders, respectively.
 
 ## Frontend 
+If making an `.env` file, copy the values from here and paste them into a file called `.env` located in the `frontend` directory.
 ```
 VITE_SUPABASE_URL=<Base URL for the database>
 VITE_SUPABASE_PUBLISHABLE_OR_ANON_KEY=<Supabase publishable key>
@@ -10,6 +11,7 @@ EXCEL_ROWS_PER_VECTOR=10
 ```
 
 ## Backend
+If making an `.env` file, copy the values from here and paste them into a file called `.env` located in the `backend` directory.
 ```
 AI_API_PROVIDER=<Either AZURE, OLLAMA, or OPENAI>
 OLLAMA_API_BASE=<Base URL for an Ollama server>
