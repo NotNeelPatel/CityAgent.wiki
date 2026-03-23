@@ -75,14 +75,27 @@ python -m uvicorn src.server:app --host 0.0.0.0 --port 8000 --reload
 ```
 
 You can test the backend is running by running a `curl` command
-```
+```sh
 curl -X GET "http://localhost:8000/health"
 ```
 
 This should return
-```
+```sh
 {"status":"ok"}
 ```
 
 ### Backend Docker Deployment
 
+It is recommended that CityAgent is deployed using Docker as it simplifies the entire process. Once Docker is installed, use the following commands to setup a Docker environment:
+
+Build the backend image from the `backend` directory
+```sh
+docker build -t cityagent-backend -f Dockerfile .
+```
+
+To run the docker container locally, use `docker run`
+```sh
+docker run --rm -p 8000:8000 \
+  -v "$(pwd)/backend/src:/app/src" \
+  cityagent-backend
+```
